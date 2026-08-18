@@ -11,6 +11,9 @@ A collection of beginner to intermediate Machine Learning practice projects cove
 │       ├── Heart-Disease.ipynb
 │       └── heart.csv
 └── Regresion/
+    ├── Boston_Housing/
+    │   ├── boston-house-prices.ipynb
+    │   └── housing.csv
     ├── Ford_Car_Price/
     │   ├── car_price.ipynb
     │   └── ford.csv
@@ -32,6 +35,12 @@ A collection of beginner to intermediate Machine Learning practice projects cove
   - **Key Steps**: Handling biological zero-value anomalies (Cholesterol and RestingBP), exploratory data analysis, one-hot encoding, feature standardization, and Pearson correlation ranking.
 
 ### Regression
+
+- **Boston Housing Price Prediction (`Regresion/Boston_Housing`)**
+  - **Dataset**: `housing.csv` (506 rows, 14 features)
+  - **Task**: Predict median value of owner-occupied homes in $1000's.
+  - **Key Steps**: Exploratory data analysis, correlation ranking, feature standardization with `StandardScaler`, and multi-model evaluation.
+  - **Results**: Gradient Boosting Regressor achieved the highest performance with an R² of 91.20% (MAE = 0.212, RMSE = 0.277), outperforming Random Forest (R² = 87.10%) and Linear Regression (R² = 66.90%).
 
 - **Ford Car Price Prediction (`Regresion/Ford_Car_Price`)**
   - **Dataset**: `ford.csv` (17,966 rows, 9 features)
